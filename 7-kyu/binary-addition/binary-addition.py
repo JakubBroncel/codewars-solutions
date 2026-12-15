@@ -1,4 +1,5 @@
 def add_binary(a,b):
+​
     answer = ""
     sum = a+b
 ​
@@ -7,3 +8,4 @@ def add_binary(a,b):
         sum = (sum // 2)
 ​
     return(answer)
+​
